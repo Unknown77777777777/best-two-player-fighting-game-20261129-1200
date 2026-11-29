@@ -1,8 +1,8 @@
 # NEON RONIN — Duel di Atap Kota
 
-![make.fun](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)
-![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/Unknown77777777777/best-two-player-fighting-game-20261129-1200/rank.svg)
-![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/Unknown77777777777/best-two-player-fighting-game-20261129-1200/reward.svg)
+[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/Unknown77777777777/best-two-player-fighting-game-20261129-1200/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/Unknown77777777777/best-two-player-fighting-game-20261129-1200/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
 
 Game fighting 2 pemain di satu keyboard, satu layar. Dua ronin siluet neon — **Kaze** (cyan, katana, cepat) dan **Oni-Mecha** (magenta, armor berat, pukulannya sakit) — bertarung di atap gedung pencakar langit saat hujan neon, dengan bulan besar dan horizon kota cyberpunk di belakang. Semua gambar prosedural di canvas 2D, tanpa aset eksternal dan tanpa suara.
 
